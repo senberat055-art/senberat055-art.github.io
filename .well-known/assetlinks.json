@@ -1,1 +1,15 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"app.lorevara.books","sha256_cert_fingerprints":["6C:7D:A9:EE:4E:54:14:F4:4F:34:73:F6:B2:02:37:20:48:B6:6A:EC:0C:BC:EE:1F:C7:57:6F:AF:DD:DA:9A:77"]}}]
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "app.lorevara.books",
+   "sha256_cert_fingerprints": [
+    "06:A9:30:B9:4F:EF:B2:96:0A:43:46:9D:CB:0A:6E:DF:65:B1:F4:1A:BD:6D:83:80:4B:1F:A1:7A:0A:61:A2:76",
+    "6C:7D:A9:EE:4E:54:14:F4:4F:34:73:F6:B2:02:37:20:48:B6:6A:EC:0C:BC:EE:1F:C7:57:6F:AF:DD:DA:9A:77"
+   ]
+  }
+ }
+]
